@@ -1,0 +1,3 @@
+# Ikat body JSON dari hasil validasi OpenAPI
+
+PRD menetapkan OpenAPI sebagai sumber kontrak HTTP dan awalnya mengusulkan server non-strict dengan binding body oleh Fiber. Pilihan strict Fiber v3 dengan middleware OpenAPI meneruskan nilai body tervalidasi ke handler yang digenerasi, sehingga aturan schema berlaku pada nilai yang dipakai aplikasi tanpa decoding body kedua. Pilihan ini mengubah signature adapter HTTP dan mempertahankan Fiber v3, pemetaan error terpusat, serta OpenAPI sebagai sumber kontrak. [Dokumentasi oapi-codegen](https://github.com/oapi-codegen/oapi-codegen/blob/main/README.md#requestresponse-validation), [rilis Fiber v3 middleware](https://github.com/oapi-codegen/fiber-v3-middleware/releases/tag/v0.3.0)

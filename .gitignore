@@ -1,0 +1,6 @@
+.env
+config.yaml
+/bin/
+/coverage.out
+/coverage.html
+.codegraph/
