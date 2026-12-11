@@ -1,0 +1,3 @@
+[database]
+# Credentials are supplied through PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD.
+version_table = public.schema_version
